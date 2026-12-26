@@ -33,6 +33,7 @@ function sync() {
     { path: path.join(ROOT_DIR, 'CLAUDE.md'), content: templateContent },
     { path: path.join(ROOT_DIR, 'GEMINI.md'), content: templateContent },
     { path: path.join(ROOT_DIR, '.windsurfrules'), content: templateContent },
+    { path: path.join(ROOT_DIR, '.github', 'copilot-instructions.md'), content: templateContent },
     { path: path.join(ROOT_DIR, 'SKILL.md'), content: SKILL_FRONTMATTER + templateContent },
     { path: path.join(ROOT_DIR, '.cursor', 'rules', 'bitacora.mdc'), content: CURSOR_FRONTMATTER + templateContent }
   ];
